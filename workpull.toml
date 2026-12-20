@@ -1,0 +1,15 @@
+states = ["Options", "Backlog", "In Progress", "Review", "UAT", "Done"]
+swimlanes = ["Expedite", "Develop"]
+expedite_lane = "Expedite"
+
+[wip_limits]
+Options = inf
+Backlog = 5
+"In Progress" = 2
+Review = 2
+UAT = 2
+Done = inf
+
+[lane_limits]
+Expedite = 1
+Develop = 11
