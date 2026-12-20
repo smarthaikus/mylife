@@ -26,6 +26,19 @@ mylife separates the layers:
 The public repository holds the facade and the judgement layer. No
 personal data belongs here; a person's implementation stays theirs.
 
+## Usage
+
+Commands are added as the need arises. The first one manages 401(k)
+contributions: per-paycheck deferral, expected match, and after-tax
+(mega backdoor) amounts and percentages that exactly fill the limits
+over the remaining pay periods.
+
+    python3 -m mylife 401k --pay-per-period 10000 --periods-left 26
+
+Year-to-date amounts, limits, and match rate are options; see
+`python3 -m mylife 401k --help`. Personal numbers stay with the
+person — they are inputs, never committed here.
+
 ## Status
 
 Early design. The first work is settling the facade contract in
